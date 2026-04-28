@@ -1,0 +1,18 @@
+@import './components/global/variables';
+@import './components/global/mixins';
+@import './components/global/extends';
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ESTILOS */
+body {
+    font-family: $fuente-principal;
+    color: $negro;
+    background-color: $blanco;
+}

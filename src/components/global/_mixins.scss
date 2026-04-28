@@ -1,0 +1,13 @@
+@mixin flex-center {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+@mixin hover-gris {
+    transition: background-color 0.2s ease;
+
+    &:hover {
+        background-color: $gris-hover;
+    }
+}

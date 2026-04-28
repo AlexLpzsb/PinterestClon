@@ -1,0 +1,23 @@
+@import "../../../../../main.scss";
+
+.user-menu-item {
+    .icon-button {
+        @extend %btn-reset;
+        border-radius: 50%;
+        width: 2.5rem;
+        height: 2.5rem;
+        @include flex-center;
+        @include hover-gris;
+
+        .icon-img {
+            width: 1.5rem;
+            height: 1.5rem;
+            object-fit: contain;
+        }
+
+        &#profile .icon-img {
+            border-radius: 50%;
+            object-fit: cover;
+        }
+    }
+}

@@ -1,0 +1,21 @@
+@import "../../../../../main.scss";
+
+.navLink {
+    a {
+        text-decoration: none;
+        color: $negro;
+        font-weight: 500;
+        padding: 0.75rem 1rem;
+        border-radius: 1.5rem;
+        @include hover-gris;
+    }
+
+    &:first-child a {
+        background-color: $negro;
+        color: $blanco;
+
+        &:hover {
+            background-color: $negro-puro;
+        }
+    }
+}

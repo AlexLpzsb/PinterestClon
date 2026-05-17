@@ -4,7 +4,7 @@ import { NavLink } from "./Navigation/NavLink/NavLink.js";
 import { UserLink } from "./Navigation/UserLink/UserLink.js";
 import { Input } from "../../elements/Input/Input.js";
 
-export const Header = (onSearch) => {
+export const Header = (onSearch, onGoHome) => { 
     const header = document.createElement("header");
     header.classList.add("header");
 
@@ -14,7 +14,7 @@ export const Header = (onSearch) => {
     logo.classList.add("logo");
 
     logo.addEventListener("click", () => {
-        onSearch("Rock The Code");
+        onGoHome(); 
     });
 
     const nav = document.createElement("nav");
@@ -39,7 +39,7 @@ export const Header = (onSearch) => {
             const valorBusqueda = searchInput.value.trim();
             if (valorBusqueda !== "") {
                 onSearch(valorBusqueda);
-                searchInput.value = ""; 
+                searchInput.value = "";
             }
         }
     });
